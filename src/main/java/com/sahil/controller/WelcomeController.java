@@ -14,4 +14,9 @@ public class WelcomeController {
 		return ResponseEntity.ok("Welcome to Spring Boot App.....");
 	}
 	
+	@GetMapping("/about")
+	public ResponseEntity<String> about() {
+		return ResponseEntity.ok("Hello, This is Sahil Mandal");
+	}
+	
 }
